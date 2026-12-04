@@ -1,2 +1,2 @@
 # Anmol-ai
-anmol ai project 
+anmol ai project
